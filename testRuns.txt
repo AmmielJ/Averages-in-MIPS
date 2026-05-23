@@ -1,0 +1,73 @@
+testCases:
+Enter the number of assignments (between 1 and 25): 10
+Enter score: 100
+Enter score: 92
+Enter score: 87
+Enter score: 86
+Enter score: 60
+Enter score: 50
+Enter score: 80
+Enter score: 82
+Enter score: 85
+Enter score: 79
+Original scores: 100 92 87 86 60 50 80 82 85 79 
+Sorted scores (in descending order): 100 92 87 86 85 82 80 79 60 50 
+Enter the number of (lowest) scores to drop: 2
+Average (rounded down) with dropped scores removed: 86
+-- program is finished running --
+
+Enter the number of assignments (between 1 and 25): 0
+Enter the number of assignments (between 1 and 25): 5
+Enter score: -2
+Enter score: 100
+Enter score: 12
+Enter score: 45
+Enter score: 77
+Original scores: -2 100 12 45 77 
+Sorted scores (in descending order): 100 77 45 12 -2 
+Enter the number of (lowest) scores to drop: 1
+Average (rounded down) with dropped scores removed: 58
+-- program is finished running --
+
+Enter the number of assignments (between 1 and 25): 35
+Enter the number of assignments (between 1 and 25): 6
+Enter score: 100
+Enter score: 100
+Enter score: 92
+Enter score: 85
+Enter score: 87
+Enter score: 98
+Original scores: 100 100 92 85 87 98 
+Sorted scores (in descending order): 100 100 98 92 87 85 
+Enter the number of (lowest) scores to drop: 3
+Average (rounded down) with dropped scores removed: 99
+-- program is finished running --
+
+Enter the number of assignments (between 1 and 25): 5
+Enter score: 100
+Enter score: 12
+Enter score: 13
+Enter score: 45
+Enter score: 77
+Original scores: 100 12 13 45 77 
+Sorted scores (in descending order): 100 77 45 13 12 
+Enter the number of (lowest) scores to drop: 7
+Enter the number of (lowest) scores to drop: 6
+Enter the number of (lowest) scores to drop: 5
+All scores dropped!
+-- program is finished running --
+
+Enter the number of assignments (between 1 and 25): 5
+Enter score: 100
+Enter score: 99
+Enter score: 72
+Enter score: 88
+Enter score: 90
+Original scores: 100 99 72 88 90 
+Sorted scores (in descending order): 100 99 90 88 72 
+Enter the number of (lowest) scores to drop: -1
+Enter the number of (lowest) scores to drop: 0
+Average (rounded down) with dropped scores removed: 89
+-- program is finished running --
+
+
